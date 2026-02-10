@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1>My Account</h1>
+
+<p>Welcome, <strong>{{ session["username"] }}</strong></p>
+
+<form method="post" action="{{ url_for('delete_account') }}">
+    <button class="danger">Delete My Account</button>
+</form>
+{% endblock %}
